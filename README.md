@@ -14,15 +14,15 @@ x install tealdeer
 
 ## Code insight
 
-Total: **4,244** lines of code across **43** files in the top 5 languages.
+Total: **4,207** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,004 | 165 | 624 | 11 |
+| Rust | 3,968 | 160 | 618 | 10 |
 | Svg | 104 | 0 | 0 | 2 |
-| Toml | 69 | 3 | 11 | 4 |
+| Toml | 68 | 3 | 11 | 4 |
 | Sh | 67 | 23 | 6 | 2 |
-| Markdown | 0 | 1,225 | 477 | 24 |
+| Markdown | 0 | 1,208 | 462 | 23 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.9.1` (2026-10-24)
-- **Last commit**: 2026-10-24
+- **Last commit**: 2026-12-05
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 6,708 · **Forks**: 171 · **Open issues**: 207 · **Contributors**: 81
+- **Stars**: 6,710 · **Forks**: 172 · **Open issues**: 209 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 257 · **Open PRs**: 6 · **Closed issues**: 191 · **Open issues**: 16 · **Commits**: 603
+- **Releases**: 19 · **Merged PRs**: 259 · **Open PRs**: 3 · **Closed issues**: 193 · **Open issues**: 16 · **Commits**: 610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 8 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for tealdeer lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:49:57Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:41:27Z._
