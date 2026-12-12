@@ -1,39 +1,74 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tealdeer
+- repo: chocolatey
   binname: tealdeer
   visiblename: tealdeer
   version: 1.9.1
-  origversion: 1.9.1-1
+  origversion: null
   status: newest
-  summary: A fast tldr client in Rust
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
+  summary: A very fast implementation of tldr in Rust.
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.7.2
+  origversion: 1.7.2-1+deb13u1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.9.0
+  origversion: 1.9.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
+  categories:
+    - misc
+- repo: chimera
+  subrepo: user
   srcname: tealdeer
-  binname: tealdeer
-  visiblename: tealdeer
-  version: 1.9.1
-  origversion: 1.9.1-1
-  status: newest
-  summary: A fast tldr client in Rust
+  binname: tealdeer-zshcomp
+  visiblename: tealdeer-zshcomp
+  version: 1.8.1
+  origversion: 1.8.1-r0
+  status: outdated
+  summary: Alternative implementation of tldr (zsh completions)
   licenses:
     - MIT
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tealdeer
-  binname: tealdeer
-  visiblename: tealdeer
-  version: 1.9.1
-  origversion: 1.9.1-1
-  status: newest
-  summary: A fast tldr client in Rust
+- repo: aur
+  srcname: tealdeer-git
+  binname: tealdeer-git
+  visiblename: tealdeer-git
+  version: r444.357f0e7
+  origversion: r444.357f0e7-1
+  status: rolling
+  summary: A fast tldr client in Rust.
+  maintainers:
+    - dbrgn@aur
   licenses:
+    - Apache
     - MIT
-    - Apache-2.0
 - repo: alpine_edge
   subrepo: testing
   srcname: tealdeer
@@ -142,19 +177,6 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: aur
-  srcname: tealdeer-git
-  binname: tealdeer-git
-  visiblename: tealdeer-git
-  version: r444.357f0e7
-  origversion: r444.357f0e7-1
-  status: rolling
-  summary: A fast tldr client in Rust.
-  maintainers:
-    - dbrgn@aur
-  licenses:
-    - Apache
-    - MIT
 - repo: artix
   subrepo: galaxy
   srcname: tealdeer
@@ -211,24 +233,6 @@
   summary: Alternative implementation of tldr (fish completions)
   licenses:
     - MIT
-- repo: chimera
-  subrepo: user
-  srcname: tealdeer
-  binname: tealdeer-zshcomp
-  visiblename: tealdeer-zshcomp
-  version: 1.8.1
-  origversion: 1.8.1-r0
-  status: outdated
-  summary: Alternative implementation of tldr (zsh completions)
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: tealdeer
-  visiblename: tealdeer
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: A very fast implementation of tldr in Rust.
 - repo: chromebrew
   srcname: tealdeer
   visiblename: tealdeer
@@ -280,7 +284,7 @@
     - tealdeer
   visiblename: rust-tealdeer
   version: 1.9.0
-  origversion: 1.9.0-1
+  origversion: 1.9.0-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -315,64 +319,6 @@
     - ncts@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.9.0
-  origversion: 1.9.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-    - rust-tealdeer-debuginfo
-    - rust-tealdeer-debugsource
-  visiblename: rust-tealdeer
-  version: 1.6.1
-  origversion: 1.6.1-3.fc39
-  status: outdated
-  summary: Fetch and show tldr help pages for many CLI commands
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-    - rust-tealdeer-debuginfo
-    - rust-tealdeer-debugsource
-  visiblename: rust-tealdeer
-  version: 1.6.1
-  origversion: 1.6.1-8.fc39
-  status: outdated
-  summary: Fetch and show tldr help pages for many CLI commands
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: rust-tealdeer
@@ -533,6 +479,20 @@
     - MIT OR Apache-2.0
   categories:
     - Unspecified
+- repo: parrot
+  subrepo: parrot/main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.7.2
+  origversion: 1.7.2-1+deb13u1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
+  categories:
+    - misc
 - repo: freebsd
   srcname: sysutils/tealdeer
   binname: tealdeer
@@ -565,30 +525,6 @@
     - ZLIB
   categories:
     - app-misc
-- repo: pkgsrc_2026_3
-  srcname: sysutils/tealdeer
-  binname: tealdeer
-  visiblename: sysutils/tealdeer
-  version: 1.9.0
-  origversion: null
-  status: outdated
-  summary: Simplified, example based and community-driven man pages
-  maintainers:
-    - bsiegert@netbsd.org
-  categories:
-    - sysutils
-- repo: pkgsrc_current
-  srcname: sysutils/tealdeer
-  binname: tealdeer
-  visiblename: sysutils/tealdeer
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: Simplified, example based and community-driven man pages
-  maintainers:
-    - bsiegert@netbsd.org
-  categories:
-    - sysutils
 - repo: gentoo_ovl_guru
   srcname: app-misc/tealdeer
   visiblename: app-misc/tealdeer
@@ -658,7 +594,7 @@
     - tealdeer
   visiblename: rust-tealdeer
   version: 1.9.0
-  origversion: 1.9.0-1
+  origversion: 1.9.0-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -701,34 +637,30 @@
     - ZLIB
   categories:
     - app-misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.7.2
-  origversion: 1.7.2-1+deb13u1
+- repo: pkgsrc_2026_2
+  srcname: sysutils/tealdeer
+  binname: tealdeer
+  visiblename: sysutils/tealdeer
+  version: 1.8.1
+  origversion: null
   status: outdated
+  summary: Simplified, example based and community-driven man pages
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
+    - bsiegert@netbsd.org
   categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.5.0
-  origversion: 1.5.0-2
+    - sysutils
+- repo: pkgsrc_2026_3
+  srcname: sysutils/tealdeer
+  binname: tealdeer
+  visiblename: sysutils/tealdeer
+  version: 1.9.0
+  origversion: null
   status: outdated
+  summary: Simplified, example based and community-driven man pages
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - n@sail.ng
+    - bsiegert@netbsd.org
   categories:
-    - misc
+    - sysutils
 - repo: liguros_develop
   srcname: app-misc/tealdeer
   visiblename: app-misc/tealdeer
@@ -783,6 +715,42 @@
     - MIT
   categories:
     - sysutils
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tealdeer
+  binname: tealdeer
+  visiblename: tealdeer
+  version: 1.9.1
+  origversion: 1.9.1-1
+  status: newest
+  summary: A fast tldr client in Rust
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: tealdeer
+  binname: tealdeer
+  visiblename: tealdeer
+  version: 1.9.1
+  origversion: 1.9.1-1
+  status: newest
+  summary: A fast tldr client in Rust
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: tealdeer
+  binname: tealdeer
+  visiblename: tealdeer
+  version: 1.9.1
+  origversion: 1.9.1-1
+  status: newest
+  summary: A fast tldr client in Rust
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: msys2_clang64
   srcname: mingw-w64-tealdeer
   binname: mingw-w64-clang-x86_64-tealdeer
@@ -885,6 +853,21 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: tealdeer
+  visiblename: tealdeer
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Very fast implementation of tldr in Rust
+  maintainers:
+    - post@davidak.de
+    - alex@thinglab.org
+    - falakreyaz@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_unstable
   srcname: tealdeer
   visiblename: tealdeer
@@ -931,58 +914,46 @@
     - Apache-2.0 OR MIT
   categories:
     - Productivity/Other
-- repo: parabola
-  subrepo: extra
-  srcname: tealdeer
-  binname: tealdeer
-  visiblename: tealdeer
-  version: 1.9.1
-  origversion: 1.9.1-1
-  status: newest
-  summary: A fast tldr client in Rust
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: parrot
-  subrepo: parrot/main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.7.2
-  origversion: 1.7.2-1+deb13u1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: rust-tealdeer
-  binnames:
-    - tealdeer
-  visiblename: rust-tealdeer
-  version: 1.7.2
-  origversion: 1.7.2-1+deb13u1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: pkgsrc_2026_2
+- repo: pkgsrc_current
   srcname: sysutils/tealdeer
   binname: tealdeer
   visiblename: sysutils/tealdeer
-  version: 1.8.1
+  version: 1.9.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Simplified, example based and community-driven man pages
   maintainers:
     - bsiegert@netbsd.org
   categories:
     - sysutils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.7.2
+  origversion: 1.7.2-1+deb13u1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rust-tealdeer
+  binnames:
+    - tealdeer
+  visiblename: rust-tealdeer
+  version: 1.5.0
+  origversion: 1.5.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - n@sail.ng
+  categories:
+    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: rust-tealdeer
@@ -1004,7 +975,7 @@
     - tealdeer
   visiblename: rust-tealdeer
   version: 1.9.0
-  origversion: 1.9.0-1
+  origversion: 1.9.0-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
