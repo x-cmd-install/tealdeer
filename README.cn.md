@@ -24,6 +24,16 @@ x install tealdeer
 | Sh | 67 | 23 | 6 | 2 |
 | Markdown | 0 | 1,208 | 462 | 23 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 6/27 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/dbrgn/tealdeer>
@@ -48,12 +58,12 @@ x install tealdeer
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 8 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -85,24 +95,6 @@ x install tealdeer
 | [tealdeer-windows-x86_64-msvc.exe](https://github.com/dbrgn/tealdeer/releases/download/v1.9.1/tealdeer-windows-x86_64-msvc.exe) | 3.5 MiB | `native/win/x64` |
 | [tealdeer-windows-x86_64-msvc.exe.sha256](https://github.com/dbrgn/tealdeer/releases/download/v1.9.1/tealdeer-windows-x86_64-msvc.exe.sha256) | 99 B | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tealdeer) 上共有 **83** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**47** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.9.0` | ⚠️ outdated |
-| Debian 14 | `1.9.0` | ⚠️ outdated |
-| Debian 13 | `1.7.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.6.1` | ⚠️ outdated |
-| Arch | `1.9.1` | ✅ latest |
-| Homebrew | `1.9.1` | ✅ latest |
-| Nix unstable | `1.9.1` | ✅ latest |
-| Void | `1.9.1` | ✅ latest |
-| Alpine edge | `1.9.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.9.1` | ✅ latest |
-
 ## 改进这些数据
 
 tealdeer 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tealdeer` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -112,4 +104,4 @@ tealdeer 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:45:27Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T15:06:59Z._
