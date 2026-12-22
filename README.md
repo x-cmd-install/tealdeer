@@ -14,13 +14,13 @@ x install tealdeer
 
 ## Code insight
 
-Total: **4,207** lines of code across **41** files in the top 5 languages.
+Total: **4,255** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,968 | 160 | 618 | 10 |
+| Rust | 4,015 | 161 | 622 | 10 |
 | Svg | 104 | 0 | 0 | 2 |
-| Toml | 68 | 3 | 11 | 4 |
+| Toml | 69 | 3 | 11 | 4 |
 | Sh | 67 | 23 | 6 | 2 |
 | Markdown | 0 | 1,208 | 462 | 23 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.9.1` (2026-10-24)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-21
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 6,741 · **Forks**: 175 · **Open issues**: 209 · **Contributors**: 82
+- **Stars**: 6,742 · **Forks**: 176 · **Open issues**: 209 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 259 · **Open PRs**: 4 · **Closed issues**: 193 · **Open issues**: 16 · **Commits**: 610
+- **Releases**: 19 · **Merged PRs**: 260 · **Open PRs**: 5 · **Closed issues**: 194 · **Open issues**: 15 · **Commits**: 611
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 8 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for tealdeer lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:28:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:13Z._
