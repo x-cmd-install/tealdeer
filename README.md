@@ -14,11 +14,11 @@ x install tealdeer
 
 ## Code insight
 
-Total: **4,255** lines of code across **41** files in the top 5 languages.
+Total: **4,282** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,015 | 161 | 622 | 10 |
+| Rust | 4,042 | 161 | 626 | 10 |
 | Svg | 104 | 0 | 0 | 2 |
 | Toml | 69 | 3 | 11 | 4 |
 | Sh | 67 | 23 | 6 | 2 |
@@ -30,8 +30,8 @@ Overall score: **4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 6/27 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 6/27 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.9.1` (2026-10-24)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 6,742 · **Forks**: 176 · **Open issues**: 209 · **Contributors**: 82
+- **Stars**: 6,744 · **Forks**: 177 · **Open issues**: 209 · **Contributors**: 83
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 260 · **Open PRs**: 5 · **Closed issues**: 194 · **Open issues**: 15 · **Commits**: 611
+- **Releases**: 19 · **Merged PRs**: 261 · **Open PRs**: 1 · **Closed issues**: 195 · **Open issues**: 14 · **Commits**: 612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 8 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,6 +95,24 @@ Lowest-scoring checks:
 | [tealdeer-windows-x86_64-msvc.exe](https://github.com/dbrgn/tealdeer/releases/download/v1.9.1/tealdeer-windows-x86_64-msvc.exe) | 3.5 MiB | `native/win/x64` |
 | [tealdeer-windows-x86_64-msvc.exe.sha256](https://github.com/dbrgn/tealdeer/releases/download/v1.9.1/tealdeer-windows-x86_64-msvc.exe.sha256) | 99 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **83** distros on [repology.org](https://repology.org/project/tealdeer). **31** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.9.0` | ⚠️ outdated |
+| Debian 14 | `1.9.0` | ⚠️ outdated |
+| Debian 13 | `1.7.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.6.1` | ⚠️ outdated |
+| Arch | `1.9.1` | ✅ latest |
+| Homebrew | `1.9.1` | ✅ latest |
+| Nix unstable | `1.9.1` | ✅ latest |
+| Void | `1.9.1` | ✅ latest |
+| Alpine edge | `1.9.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.9.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tealdeer lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tealdeer` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +122,4 @@ Install metadata for tealdeer lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:03:48Z._
