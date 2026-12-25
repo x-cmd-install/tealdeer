@@ -1,3 +1,14 @@
+- repo: chimera
+  subrepo: user
+  srcname: tealdeer
+  binname: tealdeer
+  visiblename: tealdeer
+  version: 1.9.1
+  origversion: 1.9.1-r0
+  status: newest
+  summary: Alternative implementation of tldr
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: tealdeer
@@ -66,26 +77,6 @@
     - MIT and Apache-2.0
   categories:
     - Documentation
-- repo: liguros_develop
-  srcname: app-misc/tealdeer
-  visiblename: app-misc/tealdeer
-  version: 1.9.0
-  origversion: null
-  status: legacy
-  summary: A very fast implementation of tldr in Rust
-  maintainers:
-    - ingenarel_neojesus@disroot.org
-  licenses:
-    - Apache-2.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - BSD
-    - CDLA-Permissive-2.0
-    - Unicode-3.0
-    - ZLIB
-  categories:
-    - app-misc
 - repo: altsisyphus
   srcname: tealdeer
   binnames:
@@ -151,17 +142,6 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: tealdeer
-  binname: tealdeer
-  visiblename: tealdeer
-  version: 1.9.1
-  origversion: 1.9.1-r0
-  status: newest
-  summary: Alternative implementation of tldr
-  licenses:
-    - MIT
 - repo: chimera
   subrepo: user
   srcname: tealdeer
@@ -593,6 +573,50 @@
     - ncts@debian.org
   categories:
     - misc
+- repo: nix_stable_24_11
+  srcname: tealdeer
+  visiblename: tealdeer
+  version: 1.7.0
+  origversion: null
+  status: outdated
+  summary: Very fast implementation of tldr in Rust
+  maintainers:
+    - post@davidak.de
+    - alex@thinglab.org
+    - falakreyaz@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_05
+  srcname: tealdeer
+  visiblename: tealdeer
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  summary: Very fast implementation of tldr in Rust
+  maintainers:
+    - post@davidak.de
+    - alex@thinglab.org
+    - falakreyaz@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_25_11
+  srcname: tealdeer
+  visiblename: tealdeer
+  version: 1.8.1
+  origversion: null
+  status: outdated
+  summary: Very fast implementation of tldr in Rust
+  maintainers:
+    - post@davidak.de
+    - alex@thinglab.org
+    - falakreyaz@gmail.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: liguros_stable
   srcname: app-misc/tealdeer
   visiblename: app-misc/tealdeer
@@ -615,6 +639,26 @@
   version: 1.9.1
   origversion: null
   status: newest
+  summary: A very fast implementation of tldr in Rust
+  maintainers:
+    - ingenarel_neojesus@disroot.org
+  licenses:
+    - Apache-2.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - BSD
+    - CDLA-Permissive-2.0
+    - Unicode-3.0
+    - ZLIB
+  categories:
+    - app-misc
+- repo: liguros_develop
+  srcname: app-misc/tealdeer
+  visiblename: app-misc/tealdeer
+  version: 1.9.0
+  origversion: null
+  status: legacy
   summary: A very fast implementation of tldr in Rust
   maintainers:
     - ingenarel_neojesus@disroot.org
@@ -742,50 +786,6 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: nix_stable_24_11
-  srcname: tealdeer
-  visiblename: tealdeer
-  version: 1.7.0
-  origversion: null
-  status: outdated
-  summary: Very fast implementation of tldr in Rust
-  maintainers:
-    - post@davidak.de
-    - alex@thinglab.org
-    - falakreyaz@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_05
-  srcname: tealdeer
-  visiblename: tealdeer
-  version: 1.7.2
-  origversion: null
-  status: outdated
-  summary: Very fast implementation of tldr in Rust
-  maintainers:
-    - post@davidak.de
-    - alex@thinglab.org
-    - falakreyaz@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_25_11
-  srcname: tealdeer
-  visiblename: tealdeer
-  version: 1.8.1
-  origversion: null
-  status: outdated
-  summary: Very fast implementation of tldr in Rust
-  maintainers:
-    - post@davidak.de
-    - alex@thinglab.org
-    - falakreyaz@gmail.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: nix_stable_26_05
   srcname: tealdeer
   visiblename: tealdeer
@@ -801,20 +801,6 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: solus
-  srcname: tealdeer
-  binname: tealdeer-dbginfo
-  visiblename: tealdeer-dbginfo
-  version: 1.9.1
-  origversion: null
-  status: newest
-  summary: Debug symbols for tealdeer
-  maintainers:
-    - david@davidjharder.ca
-  licenses:
-    - MIT
-  categories:
-    - debug
 - repo: nix_stable_26_11
   srcname: tealdeer
   visiblename: tealdeer
@@ -877,7 +863,7 @@
   categories:
     - Productivity/Other
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: rust-tealdeer
   binnames:
     - tealdeer
@@ -891,7 +877,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: rust-tealdeer
   binnames:
     - tealdeer
@@ -1019,6 +1005,20 @@
     - MIT
   categories:
     - system.utils
+- repo: solus
+  srcname: tealdeer
+  binname: tealdeer-dbginfo
+  visiblename: tealdeer-dbginfo
+  version: 1.9.1
+  origversion: null
+  status: newest
+  summary: Debug symbols for tealdeer
+  maintainers:
+    - david@davidjharder.ca
+  licenses:
+    - MIT
+  categories:
+    - debug
 - repo: termux
   srcname: tealdeer
   binname: tealdeer
@@ -1113,6 +1113,19 @@
     - ncts@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: tealdeer-git
+  binname: tealdeer-git
+  visiblename: tealdeer-git
+  version: r444.357f0e7
+  origversion: r444.357f0e7-1
+  status: rolling
+  summary: A fast tldr client in Rust.
+  maintainers:
+    - dbrgn@aur
+  licenses:
+    - Apache
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: tealdeer
